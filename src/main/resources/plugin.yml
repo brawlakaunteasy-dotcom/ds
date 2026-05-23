@@ -1,0 +1,13 @@
+name: ExAntiBotFillter
+version: 1.0.0
+main: uz.exantibot.ExAntiBotFillter
+api-version: "1.13"
+author: ExAntiBot
+description: Cookie selection based anti-bot filter. Java 8 - Java 25 compatible.
+load: STARTUP
+load-before: []
+softdepend: []
+permissions:
+  exantibot.bypass:
+    description: Bypass the cookie verification on join.
+    default: op
